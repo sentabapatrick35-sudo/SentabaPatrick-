@@ -1,0 +1,2 @@
+# SentabaPatrick-
+sudo
